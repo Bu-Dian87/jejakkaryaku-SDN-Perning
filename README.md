@@ -1,1 +1,0 @@
-# jejakkaryaku-SDN-Perning
